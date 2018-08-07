@@ -1,0 +1,1 @@
+![ERD](https://github.com/Team-3-Project/bucket-list-api/blob/development/ERD%20for%20user%20Follow.png)
